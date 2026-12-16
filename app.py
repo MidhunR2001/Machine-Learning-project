@@ -10,7 +10,7 @@ st.header("Car Price Prediction ML Model")
 with open("model.pkl", "rb") as file:
     model = pk.load(file)
 
-cars_data = pd.read_csv("Cardetails.csv")
+cars_data = pd.read_csv("CarDetails.csv")
 
 
 def get_brand_name(car_name):
